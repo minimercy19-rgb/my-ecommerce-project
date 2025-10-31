@@ -1,0 +1,200 @@
+ body { font-family: Arial; margin: 0; padding: 10; background: #ffffff; }
+
+header {
+    background: #222;
+    padding: 5px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+}
+ 
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+}
+.hero {
+    text-align: center;
+    padding: 60px;
+    background: #59a3ee;
+    color: rgb(13, 13, 13);
+}
+
+/* Style the logo */
+.logo img {
+  height: 60px;        /* adjust size */
+  width: auto;         /* keeps shape */
+  cursor: pointer;
+}
+
+.logo img:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+}
+
+/* CART PAGE */
+.cart-container {
+    width: 80%;
+    margin: 50px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.cart-container h2 {
+    margin-bottom: 20px;
+}
+
+/* CART TABLE */
+.cart-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 25px;
+}
+
+.cart-table th, 
+.cart-table td {
+    border-bottom: 1px solid #ddd;
+    padding: 15px;
+    text-align: center;
+    font-size: 16px;
+}
+
+.cart-table th {
+    background: #f3f3f3;
+    font-weight: bold;
+}
+
+.product-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.product-info img {
+    width: 60px;
+    height: 60px;
+    border-radius: 8px;
+}
+
+/* QUANTITY INPUT */
+.qty-box {
+    width: 60px;
+    padding: 5px;
+    text-align: center;
+    font-size: 16px;
+}
+
+/* REMOVE BUTTON */
+.remove-btn {
+    background: #ff3b3b;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.remove-btn:hover {
+    opacity: 0.8;
+}
+
+/* CART SUMMARY BOX */
+.cart-summary {
+    text-align: right;
+    padding: 20px;
+    background: #fafafa;
+    border-radius: 10px;
+}
+
+.cart-summary h3 {
+    margin-bottom: 10px;
+}
+
+.cart-summary p {
+    font-size: 18px;
+    margin: 5px 0;
+}
+
+.cart-summary .total {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* BUTTONS */
+.cart-buttons {
+    margin-top: 20px;
+}
+
+.btn {
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    display: inline-block;
+}
+
+.btn.primary {
+    background: #48aadf;
+    color: white;
+}
+
+.btn.secondary {
+    background: #ddd;
+    color: black;
+}
+
+.btn:hover {
+    opacity: 0.85;
+}
+.btn {
+  background: rgb(42, 103, 234);
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: rgb(17, 227, 77);
+  transform: scale(1.05);
+}
+
+.products {
+    background: rgb(253, 254, 255);
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 equal columns */
+    gap: 20px;
+    padding: 20px;
+    justify-items: center; /* centers each item */
+}
+.products img {
+  width: 220px;             /* adjust to your liking */
+  height: 220px;            /* keep square shape */
+  object-fit: cover;        /* crop nicely instead of stretching */
+  border-radius: 10px;      /* smooth corners */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.products img:hover {
+  transform: scale(1.1);    /* zoom in on hover */
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+  cursor: pointer;
+  transform: scale(1.05) translateY(-8px);
+}
+   
+ 
+.item {
+    background: rgb(247, 247, 249);
+    padding: 9px;
+    width: 205px;
+    text-align: center;
+}
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 1px;
+    margin-top: 120px;
+}
